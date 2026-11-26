@@ -3,48 +3,55 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>District Leadership | Leo District 315 A3</title>
-<meta name="description" content="Meet the Lions District Governor's team, the Leo Standing Committee and the Leo District Committee.">
-<meta property="og:title" content="District Leadership | Leo District 315 A3">
-<meta property="og:description" content="Meet the Lions District Governor's team, the Leo Standing Committee and the Leo District Committee.">
-<meta property="og:image" content="https://leo315a3.vercel.app/assets/img/hero.jpg">
-<link rel="icon" href="assets/img/logos/leo.svg">
+<title>Leadership | Lions District 315 A3</title>
+<meta name="description" content="The District Governor's team, international Lions leaders and the district cabinet of Lions District 315 A3.">
+<meta property="og:title" content="Leadership | Lions District 315 A3">
+<meta property="og:description" content="The District Governor's team, international Lions leaders and the district cabinet of Lions District 315 A3.">
+<meta property="og:image" content="assets/img/logos/lions.png">
+<meta name="theme-color" content="#052e25">
+<link rel="icon" href="assets/img/logos/lions.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Fraunces:opsz,wght@9..144,600;9..144,800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body data-page="leadership">
-<main>
-<section class="page-head"><canvas class="fx"></canvas><div class="wrap">
+<main id="main">
+<section class="page-head"><canvas class="fx" aria-hidden="true"></canvas><div class="wrap">
   <h1>District leadership</h1>
-  <p class="lede" id="termLine"></p>
-  <div class="chips jump"><a class="chip" href="#dg">District Governor's Team</a><a class="chip" href="#intl">International Lions</a><a class="chip" href="#standing">Leo Standing Committee</a><a class="chip" href="#leo">Leo District Committee</a><a class="chip" href="#past">Past Leadership</a></div>
+  <p class="lede" id="termLine">Meet the Lions leading District 315 A3.</p>
+  <nav class="jump" aria-label="On this page"><a href="#dg">District Governor's Team</a><a href="#intl">International Lions</a><a href="#cabinet">District Cabinet</a><a href="#past">Past Governors</a></nav>
 </div></section>
+
 <section class="sec" id="dg"><div class="wrap">
-  <h2 class="with-logo"><span id="dgLogo"></span>District Governor's Team</h2>
+  <h2 class="center">District Governor's Team</h2>
+  <div class="center-logo" id="dgLogo"></div>
   <div id="dgBody"></div>
 </div></section>
+
 <section class="sec tint" id="intl"><div class="wrap">
-  <h2 class="with-logo"><span id="lionsLogo"></span>International Lions Personality</h2>
+  <h2 class="center">International Lions Personality</h2>
   <div id="intlBody"></div>
 </div></section>
-<section class="sec" id="standing"><div class="wrap">
-  <h2>Leo Standing Committee</h2>
-  <div id="standingBody"></div>
+
+<section class="sec" id="cabinet"><div class="wrap">
+  <h2 class="center">District Cabinet</h2>
+  <div id="cabinetBody"></div>
 </div></section>
-<section class="sec tint" id="leo"><div class="wrap">
-  <h2 class="with-logo"><span id="leoLogo"></span>Leo District Committee</h2>
-  <div id="leoBody"></div>
-</div></section>
-<section class="sec" id="past"><div class="wrap">
-  <h2>Past district presidents</h2>
-  <ul class="past" id="presidents"></ul>
-  <h2 class="gap">Past leadership teams</h2>
-  <ul class="past" id="pastTeams"></ul>
+
+<section class="sec tint" id="past"><div class="wrap">
+  <h2>Past District Governors</h2>
+  <ul class="past" id="pastGov"></ul>
 </div></section>
 </main>
-<script src="assets/js/data.js"></script>
+<script src="data/site.js"></script>
+<script src="data/leadership.js"></script>
+<script src="data/leo.js"></script>
+<script src="data/clubs.js"></script>
+<script src="data/service.js"></script>
+<script src="data/news.js"></script>
+<script src="data/gallery.js"></script>
+<script src="data/about.js"></script>
 <script src="assets/js/main.js"></script>
 </body>
 </html>
